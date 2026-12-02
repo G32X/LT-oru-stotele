@@ -57,6 +57,9 @@ Programinėje įrangoje įdiegti du LHMT sąrašai, jie čia pateikti atvirai pa
 
 ## Kiti duomenys
 
+- **Pavojingų reiškinių įspėjimai:** LHMT įspėjimai, gaunami per MeteoAlarm (EUMETNET), <https://meteoalarm.org>,
+  licencija **CC BY 4.0** (<https://creativecommons.org/licenses/by/4.0/>). Rodomi geltoni, oranžiniai ir raudoni
+  įspėjimai pasirinktos vietovės apskričiai; tekstas nekeičiamas, pakeistas tik laiko formatas.
 - **Kritulių radaras:** Weather data by RainViewer, <https://www.rainviewer.com>. Radaro duomenis teikia nacionalinės meteorologijos tarnybos, žr. <https://www.rainviewer.com/sources.html>.
 - **Žemėlapis:** Made with Natural Earth (viešasis domenas), <https://www.naturalearthdata.com>.
 
@@ -77,7 +80,7 @@ Programinėje įrangoje įdiegti du LHMT sąrašai, jie čia pateikti atvirai pa
   ar debesijos paskyrų. Bluetooth išjungtas. Ekraniukas priima tik susieto lauko jutiklio ESP-NOW paketus
   (temperatūra, drėgmė, baterijos įtampa; griežtas formatas, jokių komandų). Jutiklį susieja tik naudotojas
   (**Nustatymai → Ieškoti jutiklių**).
-- **Šifruotas ryšys.** Visi ryšiai (api.meteo.lt, RainViewer, GitHub) naudoja HTTPS, o serverių sertifikatai tikrinami pagal Mozilla šakninių sertifikatų sąrašą.
+- **Šifruotas ryšys.** Visi ryšiai (api.meteo.lt, MeteoAlarm, RainViewer, GitHub) naudoja HTTPS, o serverių sertifikatai tikrinami pagal Mozilla šakninių sertifikatų sąrašą.
 - **Gamykliniai nustatymai.** Mygtukas **Nustatymai → Gamykliniai nustatymai** ištrina Wi-Fi tinklą ir slaptažodį, vietovę bei kitus nustatymus.
 - **Saugumo atnaujinimai** leidžiami bent iki 2031-12-31. Apie spragas praneškite privačiai, kaip aprašyta [`SECURITY.md`](SECURITY.md).
   Komponentų sąrašas (SBOM, CycloneDX): [`sbom.cdx.json`](sbom.cdx.json).

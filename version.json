@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.20",
-    "build":  47,
-    "size":  3942512,
-    "md5":  "3a4818eb1c114c2862edccb1659c7667",
-    "date":  "2026-11-27 20:41",
-    "notes":  "Lauko jutikliu paieska ir susiejimas nustatymuose; vertikalios linijos jutiklio grafikuose; tvarkingesnis nustatymu puslapis"
+    "version":  "1.3.21",
+    "build":  48,
+    "size":  3954400,
+    "md5":  "7ea05b3523cd06d22dbbe3fdbd1f6830",
+    "date":  "2026-12-02 21:09",
+    "notes":  "Pavojingų reiškinių įspėjimai (LHMT per MeteoAlarm) žemėlapio kampe; temperatūrų juosta skiltyje Dabar (AMS stotis, jutiminė temperatūra, lauko jutiklis); mėnulio fazė; patikslinti langelių pavadinimai (Dienos ilgumas, Santykinė oro drėgmė, Atmosferos slėgis)."
 }
