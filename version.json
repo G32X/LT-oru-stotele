@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.22",
-    "build":  49,
-    "size":  3954560,
-    "md5":  "c97a4a12616f98b51db4c7d1e6b294b5",
-    "date":  "2026-12-02 22:05",
-    "notes":  "Valandų ir savaitės sąrašai sustoja ties pirma ir paskutine eilute (ir greitai slenkant)."
+    "version":  "1.3.23",
+    "build":  50,
+    "size":  3958256,
+    "md5":  "728b67883ca0c72ec58c3f344fc17f47",
+    "date":  "2026-12-03 18:22",
+    "notes":  "AMS stoties langas (paspaudus kortele), aiskesni mygtukai, menulio ikona be interneto"
 }
