@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:3e659d9f-0f25-4332-a7e3-ef6990fcc68b",
+  "serialNumber": "urn:uuid:a9d5f496-6c15-465e-8614-5a80dc0973fd",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-03T21:04:08Z",
+    "timestamp": "2026-12-03T21:34:25Z",
     "component": {
       "type": "firmware",
       "name": "Lietuvos orų stotelė",
-      "version": "1.4.1",
-      "bom-ref": "oru-stotele@1.4.1",
+      "version": "1.4.2",
+      "bom-ref": "oru-stotele@1.4.2",
       "description": "Firmware for Waveshare ESP32-S3-Touch-LCD-7B"
     }
   },
@@ -208,7 +208,7 @@
   ],
   "dependencies": [
     {
-      "ref": "oru-stotele@1.4.1",
+      "ref": "oru-stotele@1.4.2",
       "dependsOn": [
         "arduino-esp32@3.3.12",
         "esp-idf@5.5.5",
