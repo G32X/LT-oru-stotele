@@ -31,6 +31,8 @@ Naują ekraniuką galima užprogramuoti tiesiai iš naršyklės: **<https://g32x
 | Vėjo žemėlapis ir valandinė prognozė | Kritulių žemėlapis ir savaitės prognozė |
 | ![Faktiniai orai](screenshots/12-faktiniai-orai.png) | ![Pavojingi reiškiniai](screenshots/13-ispejimai.png) |
 | Faktiniai orai: visi artimiausios AMS matavimai | Pavojingų reiškinių įspėjimai |
+| ![Išorinis jutiklis, 24 valandos](screenshots/14-jutiklis-24h.png) | ![Išorinis jutiklis, 7 dienos](screenshots/15-jutiklis-7d.png) |
+| Išorinis jutiklis: 24 valandų grafikai, aukščiausia ir žemiausia temperatūra, didžiausia ir mažiausia drėgmė (pavyzdiniai kambario duomenys) | Išorinis jutiklis: 7 dienų grafikai (pavyzdiniai kambario duomenys) |
 | ![Radaras](screenshots/04-radaras.png) | ![Upės ir ežerai](screenshots/10-upes-ezerai.png) |
 | Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.; nuotraukoje pavyzdiniai krituliai) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai |
 | ![Žemėlapio režimai](screenshots/11-rezimai.png) | ![Paieška](screenshots/05-paieska.png) |
