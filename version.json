@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.0",
-    "build":  53,
-    "size":  3958608,
-    "md5":  "486196a9878968e19ceb2b577e2ccd86",
-    "date":  "2026-12-03 22:31",
-    "notes":  "1.4.0: Faktiniai orai, AMS langas, nauji mygtukai, spalvotos jutiklio korteles, sklandesnis savaites sarasas"
+    "version":  "1.4.1",
+    "build":  54,
+    "size":  3958624,
+    "md5":  "81053b179e7bbf91736395cd99f8c70b",
+    "date":  "2026-12-03 23:04",
+    "notes":  "Isorinis jutiklis (pavadinimas nustatymuose)"
 }
