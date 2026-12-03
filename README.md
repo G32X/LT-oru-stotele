@@ -3,6 +3,18 @@
 Šiame repo yra sukompiliuota „Lietuvos orų stotelė“ programa Waveshare ESP32-S3-Touch-LCD-7B ekraniukui (`firmware.bin`, `version.json`).
 Ekraniukai ją atsisiunčia per Wi-Fi: **Nustatymai → Programinė įranga**.
 
+## Galimybės
+
+- **Orų žemėlapis:** temperatūra, vėjas, krituliai iki 24 valandų į priekį, kritulių radaras (2 val. istorija), upės ir ežerai.
+- **Prognozė** pasirinktai vietovei (2324 LHMT vietovės): dabar, kas valandą 48 val. ir 7 dienoms.
+- **Faktiniai orai:** paskutinis artimiausios LHMT automatinės meteorologijos stoties (AMS) matavimas. Paspaudus kortelę
+  atsiveria visi dydžiai: temperatūra, jutiminė temperatūra, drėgmė, rasos taškas, vėjas ir gūsiai, slėgis, krituliai,
+  debesuotumas, sniego danga.
+- **Pavojingų reiškinių įspėjimai** (LHMT, per MeteoAlarm) pasirinktos vietovės apskričiai: ženklas žemėlapio kampe,
+  paspaudus – aprašymas ir rekomendacijos.
+- **Išorinis jutiklis** (pasirinktinai, ESP-NOW): temperatūra ir drėgmė, 24 val. ir 7 dienų grafikai, žemiausios ir aukščiausios reikšmės.
+- Mėnulio fazė, dienos ilgumas, šviesi ir tamsi tema, užsklanda, automatiniai atnaujinimai per Wi-Fi.
+
 ## Įrašymas per USB (naujam ekraniukui)
 
 Naują ekraniuką galima užprogramuoti tiesiai iš naršyklės: **<https://g32x.github.io/LT-oru-stotele/>**
@@ -17,14 +29,16 @@ Naują ekraniuką galima užprogramuoti tiesiai iš naršyklės: **<https://g32x
 | Pradžios ekranas | Orų žemėlapis ir dabartiniai orai |
 | ![Vėjas ir valandinė prognozė](screenshots/02-vejas-valandos.png) | ![Krituliai ir savaitė](screenshots/03-krituliai-savaite.png) |
 | Vėjo žemėlapis ir valandinė prognozė | Kritulių žemėlapis ir savaitės prognozė |
+| ![Faktiniai orai](screenshots/12-faktiniai-orai.png) | ![Pavojingi reiškiniai](screenshots/13-ispejimai.png) |
+| Faktiniai orai: visi artimiausios AMS matavimai | Pavojingų reiškinių įspėjimai |
 | ![Radaras](screenshots/04-radaras.png) | ![Upės ir ežerai](screenshots/10-upes-ezerai.png) |
-| Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai |
+| Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.; nuotraukoje pavyzdiniai krituliai) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai |
 | ![Žemėlapio režimai](screenshots/11-rezimai.png) | ![Paieška](screenshots/05-paieska.png) |
 | Žemėlapio režimų sąrašas | Vietovės paieška (2324 LHMT vietovės, taip pat upės ir ežerai) |
 | ![Šviesi tema](screenshots/08-sviesi-orai.png) | ![Šviesi tema, radaras](screenshots/09-sviesi-radaras.png) |
 | Šviesi tema | Šviesi tema: radaras ir savaitės prognozė |
 | ![Nustatymai](screenshots/07-nustatymai.png) | ![Užsklanda](screenshots/06-uzsklanda.png) |
-| Nustatymai: ryškumas, užsklanda, tema, atnaujinimai | Užsklanda |
+| Nustatymai: ryškumas, užsklanda, tema, išorinis jutiklis, atnaujinimai | Užsklanda |
 
 ## Orų duomenys (LHMT, CC BY-SA 4.0)
 
@@ -77,7 +91,7 @@ Programinėje įrangoje įdiegti du LHMT sąrašai, jie čia pateikti atvirai pa
 - **Tik naujesnės versijos.** Nuo v1.3.13 ekraniukas prieš persikraudamas patikrina, ar atsisiųsta versija naujesnė už įdiegtą,
   ir senesnės versijos neįdiegia, net jei ji tinkamai pasirašyta.
 - **Jokių tinklo paslaugų.** Ekraniukas neatidaro jokių tinklo prievadų: jame nėra interneto serverio, nuotolinio prisijungimo
-  ar debesijos paskyrų. Bluetooth išjungtas. Ekraniukas priima tik susieto lauko jutiklio ESP-NOW paketus
+  ar debesijos paskyrų. Bluetooth išjungtas. Ekraniukas priima tik susieto išorinio jutiklio ESP-NOW paketus
   (temperatūra, drėgmė, baterijos įtampa; griežtas formatas, jokių komandų). Jutiklį susieja tik naudotojas
   (**Nustatymai → Ieškoti jutiklių**).
 - **Šifruotas ryšys.** Visi ryšiai (api.meteo.lt, MeteoAlarm, RainViewer, GitHub) naudoja HTTPS, o serverių sertifikatai tikrinami pagal Mozilla šakninių sertifikatų sąrašą.
