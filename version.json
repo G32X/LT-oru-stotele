@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.25",
-    "build":  52,
-    "size":  3958624,
-    "md5":  "2de6e9258b87b82c5d6cd73a16a40edc",
+    "version":  "1.4.0",
+    "build":  53,
+    "size":  3958608,
+    "md5":  "486196a9878968e19ceb2b577e2ccd86",
     "date":  "2026-12-03 22:31",
-    "notes":  "Faktiniai orai kortele ir langas, pazymetos stoties nematuojamos reiksmes"
+    "notes":  "1.4.0: Faktiniai orai, AMS langas, nauji mygtukai, spalvotos jutiklio korteles, sklandesnis savaites sarasas"
 }
