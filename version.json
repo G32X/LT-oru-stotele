@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.24",
-    "build":  51,
-    "size":  3958688,
-    "md5":  "8f1448ec050567e47893a34c9168c560",
-    "date":  "2026-12-03 21:49",
-    "notes":  "Sklandesnis savaites sarasas, spalvotos jutiklio min/maks korteles, platesni grafikai, be jutimines temp. korteles"
+    "version":  "1.3.25",
+    "build":  52,
+    "size":  3958624,
+    "md5":  "2de6e9258b87b82c5d6cd73a16a40edc",
+    "date":  "2026-12-03 22:31",
+    "notes":  "Faktiniai orai kortele ir langas, pazymetos stoties nematuojamos reiksmes"
 }
