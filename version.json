@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.2",
-    "build":  55,
+    "version":  "1.4.3",
+    "build":  56,
     "size":  3959408,
-    "md5":  "77d6f4d9cde7c3f9749c5ee4333f15b9",
-    "date":  "2026-12-03 23:34",
-    "notes":  "Grafikai spalvinami pagal reiksme: silta raudona, salta melyna, dregna turkio, sausa smelio"
+    "md5":  "ba3e13f0cc225a16f089b76df0eba211",
+    "date":  "2026-12-08 23:32",
+    "notes":  "Paieška: orų žemėlapiuose ieškoma vietovių, upių ir ežerų žemėlapyje – upių, ežerų ir stočių"
 }
