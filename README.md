@@ -34,7 +34,7 @@ Naują ekraniuką galima užprogramuoti tiesiai iš naršyklės: **<https://g32x
 | ![Išorinis jutiklis, 24 valandos](screenshots/14-jutiklis-24h.png) | ![Išorinis jutiklis, 7 dienos](screenshots/15-jutiklis-7d.png) |
 | Išorinis jutiklis: 24 valandų grafikai, aukščiausia ir žemiausia temperatūra, didžiausia ir mažiausia drėgmė (pavyzdiniai kambario duomenys) | Išorinis jutiklis: 7 dienų grafikai (pavyzdiniai kambario duomenys) |
 | ![Radaras](screenshots/04-radaras.png) | ![Upės ir ežerai](screenshots/10-upes-ezerai.png) |
-| Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.; nuotraukoje pavyzdiniai krituliai) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai |
+| Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.; nuotraukoje pavyzdiniai krituliai) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai, nuspalvinti pagal reikšmę |
 | ![Žemėlapio režimai](screenshots/11-rezimai.png) | ![Paieška](screenshots/05-paieska.png) |
 | Žemėlapio režimų sąrašas | Vietovės paieška (2324 LHMT vietovės, taip pat upės ir ežerai) |
 | ![Šviesi tema](screenshots/08-sviesi-orai.png) | ![Šviesi tema, radaras](screenshots/09-sviesi-radaras.png) |
