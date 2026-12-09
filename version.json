@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.3",
-    "build":  56,
-    "size":  3959408,
-    "md5":  "ba3e13f0cc225a16f089b76df0eba211",
-    "date":  "2026-12-08 23:32",
-    "notes":  "Paieška: orų žemėlapiuose ieškoma vietovių, upių ir ežerų žemėlapyje – upių, ežerų ir stočių"
+    "version":  "1.4.4",
+    "build":  57,
+    "size":  3959904,
+    "md5":  "51cc3fc417fc985cc87c20c69766fa84",
+    "date":  "2026-12-09 20:08",
+    "notes":  "Upių ir ežerų grafikai nuspalvinti pagal reikšmę: vandens temperatūra ir vandens lygis"
 }
