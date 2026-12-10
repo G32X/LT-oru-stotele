@@ -34,7 +34,7 @@ Naują ekraniuką galima užprogramuoti tiesiai iš naršyklės: **<https://g32x
 | ![Išorinis jutiklis, 24 valandos](screenshots/14-jutiklis-24h.png) | ![Išorinis jutiklis, 7 dienos](screenshots/15-jutiklis-7d.png) |
 | Išorinis jutiklis: 24 valandų grafikai, aukščiausia ir žemiausia temperatūra, didžiausia ir mažiausia drėgmė (pavyzdiniai kambario duomenys) | Išorinis jutiklis: 7 dienų grafikai (pavyzdiniai kambario duomenys) |
 | ![Radaras](screenshots/04-radaras.png) | ![Upės ir ežerai](screenshots/10-upes-ezerai.png) |
-| Kritulių radaras (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.; nuotraukoje pavyzdiniai krituliai) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai, nuspalvinti pagal reikšmę |
+| Kritulių radaras: EUMETNET OPERA su LHMT radarais (2 val. istorija, lietus ir sniegas, atnaujinama kas 10 min.) | Upės ir ežerai: 97 LHMT vandens matavimo stotys, vandens lygis ir temperatūra, 7 dienų grafikai, nuspalvinti pagal reikšmę |
 | ![Žemėlapio režimai](screenshots/11-rezimai.png) | ![Paieška](screenshots/05-paieska.png) |
 | Žemėlapio režimų sąrašas | Vietovės paieška (2324 LHMT vietovės, taip pat upės ir ežerai) |
 | ![Šviesi tema](screenshots/08-sviesi-orai.png) | ![Šviesi tema, radaras](screenshots/09-sviesi-radaras.png) |
@@ -76,7 +76,7 @@ Programinėje įrangoje įdiegti du LHMT sąrašai, jie čia pateikti atvirai pa
 - **Pavojingų reiškinių įspėjimai:** LHMT įspėjimai, gaunami per MeteoAlarm (EUMETNET), <https://meteoalarm.org>,
   licencija **CC BY 4.0** (<https://creativecommons.org/licenses/by/4.0/>). Rodomi geltoni, oranžiniai ir raudoni
   įspėjimai pasirinktos vietovės apskričiai; tekstas nekeičiamas, pakeistas tik laiko formatas.
-- **Kritulių radaras:** Weather data by RainViewer, <https://www.rainviewer.com>. Radaro duomenis teikia nacionalinės meteorologijos tarnybos, žr. <https://www.rainviewer.com/sources.html>.
+- **Kritulių radaras:** EUMETNET OPERA Europos radarų kompozitas (su LHMT Laukuvos ir Trakų Vokės radarais), <https://eumetnet.github.io/openradardata-documentation/>, licencija [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Pakeitimai: iškirpta Lietuvos ir kaimyninių šalių sritis, perskaičiuota į žemėlapio projekciją, reikšmės suskirstytos į 12 spalvų, pašalinti pavieniai taškai. Sniegas pažymėtas pagal LHMT prognozuojamą oro temperatūrą artimiausiame mieste.
 - **Žemėlapis:** Made with Natural Earth (viešasis domenas), <https://www.naturalearthdata.com>.
 
 ## Saugumas
@@ -96,7 +96,7 @@ Programinėje įrangoje įdiegti du LHMT sąrašai, jie čia pateikti atvirai pa
   ar debesijos paskyrų. Bluetooth išjungtas. Ekraniukas priima tik susieto išorinio jutiklio ESP-NOW paketus
   (temperatūra, drėgmė, baterijos įtampa; griežtas formatas, jokių komandų). Jutiklį susieja tik naudotojas
   (**Nustatymai → Ieškoti jutiklių**).
-- **Šifruotas ryšys.** Visi ryšiai (api.meteo.lt, MeteoAlarm, RainViewer, GitHub) naudoja HTTPS, o serverių sertifikatai tikrinami pagal Mozilla šakninių sertifikatų sąrašą.
+- **Šifruotas ryšys.** Visi ryšiai (api.meteo.lt, MeteoAlarm, EUMETNET OPERA, GitHub) naudoja HTTPS, o serverių sertifikatai tikrinami pagal Mozilla šakninių sertifikatų sąrašą.
 - **Gamykliniai nustatymai.** Mygtukas **Nustatymai → Gamykliniai nustatymai** ištrina Wi-Fi tinklą ir slaptažodį, vietovę bei kitus nustatymus.
 - **Saugumo atnaujinimai** leidžiami bent iki 2031-12-31. Apie spragas praneškite privačiai, kaip aprašyta [`SECURITY.md`](SECURITY.md).
   Komponentų sąrašas (SBOM, CycloneDX): [`sbom.cdx.json`](sbom.cdx.json).

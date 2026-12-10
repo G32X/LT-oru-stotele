@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:9598de50-eee2-494d-b508-1e7e6d867ba7",
+  "serialNumber": "urn:uuid:80acccb2-82f9-49df-8e2c-ea90a0663a8e",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-09T18:08:00Z",
+    "timestamp": "2026-12-10T17:57:14Z",
     "component": {
       "type": "firmware",
       "name": "Lietuvos orų stotelė",
-      "version": "1.4.4",
-      "bom-ref": "oru-stotele@1.4.4",
+      "version": "1.5.0",
+      "bom-ref": "oru-stotele@1.5.0",
       "description": "Firmware for Waveshare ESP32-S3-Touch-LCD-7B"
     }
   },
@@ -138,38 +138,20 @@
     },
     {
       "type": "library",
-      "name": "PNGdec",
-      "version": "1.1.7",
+      "name": "miniz",
+      "version": "esp32s3-rom",
       "supplier": {
-        "name": "BitBank Software, Inc."
+        "name": "Rich Geldreich"
       },
       "licenses": [
         {
           "license": {
-            "id": "Apache-2.0"
+            "id": "MIT"
           }
         }
       ],
-      "purl": "pkg:github/bitbank2/PNGdec@1.1.7",
-      "description": "PNG decoder (radar tiles)",
-      "bom-ref": "PNGdec@1.1.7"
-    },
-    {
-      "type": "library",
-      "name": "zlib",
-      "version": "1.2.11",
-      "supplier": {
-        "name": "Jean-loup Gailly, Mark Adler"
-      },
-      "licenses": [
-        {
-          "license": {
-            "id": "Zlib"
-          }
-        }
-      ],
-      "description": "Part of PNGdec (inflate)",
-      "bom-ref": "zlib@1.2.11"
+      "description": "Inflate (tinfl) in the ESP32-S3 ROM, used for the radar GeoTIFF tiles",
+      "bom-ref": "miniz@esp32s3-rom"
     },
     {
       "type": "library",
@@ -208,7 +190,7 @@
   ],
   "dependencies": [
     {
-      "ref": "oru-stotele@1.4.4",
+      "ref": "oru-stotele@1.5.0",
       "dependsOn": [
         "arduino-esp32@3.3.12",
         "esp-idf@5.5.5",
@@ -217,8 +199,7 @@
         "lwip@2.2.0",
         "lvgl@9.5.0",
         "ArduinoJson@7.4.2",
-        "PNGdec@1.1.7",
-        "zlib@1.2.11",
+        "miniz@esp32s3-rom",
         "waveshare-esp32-s3-touch-lcd-7b-examples@2024-11",
         "Montserrat@7.200"
       ]

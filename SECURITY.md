@@ -43,7 +43,7 @@ reikalauja Kibernetinio atsparumo aktas (ES) 2024/2847.
   gamyklinius nustatymus.
 - Lauko jutiklio ESP-NOW paketai nešifruojami. Netoliese esantis įrenginys teoriškai galėtų apsimesti
   susietu jutikliu ir siųsti netikrus temperatūros ar drėgmės rodmenis. Kitokio poveikio ekraniukui tai neturi.
-- Orų ir radaro duomenis teikia išorinės paslaugos (LHMT, RainViewer). Jų saugumas nepriklauso šiam projektui.
+- Orų ir radaro duomenis teikia išorinės paslaugos (LHMT, MeteoAlarm, EUMETNET OPERA per EUMETSAT S3). Jų saugumas nepriklauso šiam projektui.
 
 ---
 
